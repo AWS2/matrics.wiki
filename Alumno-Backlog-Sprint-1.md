@@ -1,5 +1,5 @@
 
-## **Sprint 1 - 20h**
+## **Sprint 1 - 27h**
 ### 1. Planificación sprint 1 (5h)
 ### 2. Comunicación y puesta en común con el resto de equipos (3h)
 ### 3. Perfil del usuario (2h)
