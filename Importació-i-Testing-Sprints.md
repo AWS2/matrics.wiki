@@ -1,4 +1,3 @@
-.# TODO Sprint 1
 
 ## Importació y Testing
 
